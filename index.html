@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robert Long — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Decorative sparkles -->
+  <div class="sparkle sparkle-1" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-2" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-3" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-4" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-5" aria-hidden="true">✦</div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">RL.</a>
+      <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="#works">Works</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="hero-greeting">
+          안녕하세요 <span class="highlight-name">황금바다</span> 몰에 오신걸 환영합니다
+        </p>
+        <h1 class="hero-title">
+          An enthusiast for
+          <span class="solution-wrap">
+            solution
+            <span class="solution-line"></span>
+          </span>
+          with curious
+          <span class="curious-icons">
+            <span class="icon-circle"></span>
+            <span class="icon-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </span>
+          mind
+        </h1>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Hire Me
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </a>
+          <a href="about.html" class="btn-link">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-deco">
+          <div class="deco-box"></div>
+          <div class="deco-toggle">
+            <span class="toggle-track"></span>
+            <span class="toggle-thumb"></span>
+          </div>
+          <div class="deco-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=face"
+            alt="Robert Long 프로필 사진"
+            class="hero-photo"
+          >
+          <span class="hero-diamond" aria-hidden="true">◆</span>
+        </div>
+        <span class="hero-vertical-text" aria-hidden="true">DESIGNER</span>
+      </div>
+    </section>
+
+    <!-- Stats & Testimonials -->
+    <section class="works-intro container" id="about">
+      <div class="works-left">
+        <h2 class="section-title">Explore My Works</h2>
+        <div class="works-desc">
+          <span class="desc-line"></span>
+          <p>Skills or work examples that qualify me for a position.</p>
+        </div>
+      </div>
+
+      <div class="works-right">
+        <div class="stats">
+          <div class="stat-pill">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Years of<br>Experience</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-number">70+</span>
+            <span class="stat-label">Happy<br>Clients</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-number">140+</span>
+            <span class="stat-label">Projects<br>Done</span>
+          </div>
+        </div>
+
+        <blockquote class="testimonial">
+          <span class="quote-icon">"</span>
+          <p>Awesome! Loved his work. He delivered on time and its help to boost my business level more faster and incredible growth.</p>
+          <cite>— John Smith</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio" id="works">
+      <div class="portfolio-scroll">
+        <div class="portfolio-track">
+          <article class="portfolio-card" data-bg="pink">
+            <div class="card-mockup card-mockup--cards">
+              <div class="mock-card mock-card--1"></div>
+              <div class="mock-card mock-card--2"></div>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-bg="gray">
+            <div class="card-mockup card-mockup--flyers">
+              <div class="mock-flyer"></div>
+              <div class="mock-flyer"></div>
+            </div>
+          </article>
+
+          <article class="portfolio-card portfolio-card--featured active" data-bg="beige" data-title="Bogeta Packing & Branding" data-desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.">
+            <span class="card-tag">Branding</span>
+            <div class="card-mockup card-mockup--box">
+              <div class="mock-box">
+                <div class="mock-box-face mock-box-face--front"></div>
+                <div class="mock-box-face mock-box-face--side"></div>
+                <div class="mock-box-face mock-box-face--top"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-bg="blue">
+            <div class="card-mockup card-mockup--magazine">
+              <div class="mock-magazine">
+                <div class="mag-page mag-page--left"></div>
+                <div class="mag-page mag-page--right"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-bg="lightgray">
+            <div class="card-mockup card-mockup--mug">
+              <div class="mock-mug">
+                <div class="mug-body"></div>
+                <div class="mug-handle"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="portfolio-footer container">
+        <div class="portfolio-info">
+          <h3 class="portfolio-title" id="portfolio-title">Bogeta Packing & Branding</h3>
+          <p class="portfolio-desc" id="portfolio-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+          <a href="#" class="btn-link">More Details</a>
+        </div>
+        <a href="about.html" class="btn btn-primary btn-large">
+          View Full Portfolio
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container" id="contact">
+    <p>&copy; 2026 Robert Long. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">LinkedIn</a>
+      <a href="#">Dribbble</a>
+      <a href="#">Behance</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
